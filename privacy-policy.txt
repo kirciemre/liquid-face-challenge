@@ -1,0 +1,23 @@
+Privacy Policy for Liquid Face Challenge
+
+Effective Date: March 31, 2026
+
+1. Introduction
+Welcome to Liquid Face Challenge (the "App"). We hold your privacy in the highest regard. This Privacy Policy outlines our practices regarding the collection, use, and disclosure of your information when you use our App. 
+
+2. TrueDepth API and Facial Data
+The App uses the TrueDepth camera system and ARKit provided by Apple to track your facial expressions (e.g., smiling, winking, eyebrow movement).
+- **Purpose of Use**: The facial tracking data is used SOLELY in real-time to control the in-game character and gameplay mechanics. 
+- **Storage and Sharing**: We DO NOT record, store, or transmit your facial data to our servers or any third-party servers. All facial tracking data remains on your device, is processed entirely locally, and is instantly discarded after the real-time gameplay frame has passed. We do not use this data to personally identify you, nor do we use it for advertising or marketing. 
+
+3. Apple Game Center
+The App uses Apple Game Center to provide global score leaderboards. If you are signed into Game Center on your device, your high scores and Game Center username will be shared with Apple to be displayed on the leaderboard. This data is governed by Apple's own Privacy Policy.
+
+4. Personal Information
+We do not require you to create an account, and we do not collect any Personally Identifiable Information (PII) such as your name, email address, or phone number. 
+
+5. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. You are advised to review this page periodically for any changes. 
+
+6. Contact Us
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: kirci2@illinois.edu
